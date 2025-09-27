@@ -86,7 +86,7 @@
   |  position  |      pandas.DataFrame      |      座標データ      |
   | attendance | Optional[pandas.DataFrame] |    参加,離脱データ     |
   |    area    |    Areaオブジェクト or float     | マップ境界データ(X,Y,Z) |
-  |            |                            |
+  | time_span  |             int            | データの時間間隔 |
 
   | メソッド名 |       説明       |
   |:-----:|:--------------:|
@@ -126,10 +126,10 @@
   
   |   カラム名   |    型     |   単位   |          説明          |        データ例         |
   |:--------:|:--------:|:------:|:--------------------:|:-------------------:|
-  |  second  | datetime | 秒(UTC) |   join / leftした時刻    | 2025-05-17 13:16:55 |
-  |  action  |   str    |   -    | join / leftを識別する文字列  |       "join"        |
-  | user_id  |   int    |   -    | join / leftしたユーザーのID |         148         |
-  | is_error |   bool   |   -    |    レコードに不備が含まれるか     |        False        |
+  |  second   | datetime | 秒(UTC) |   join / leftした時刻    | 2025-05-17 13:16:55 |
+  |  action   |   str    |   -    | join / leftを識別する文字列  |       "join"        |
+  | user_name |   str    |   -    |         ユーザーの名前       |         -         |
+  | is_error  |   bool   |   -    |    レコードに不備が含まれるか     |        False        |
 
   secondはUTCを基準とする。  
 - Areaクラス(マップ境界データ)  
